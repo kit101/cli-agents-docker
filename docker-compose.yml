@@ -1,0 +1,16 @@
+services:
+  agent-base:
+    image: kit101z/agent-base:latest
+    build:
+      context: agent-base
+      dockerfile: Dockerfile
+  qodercli:
+    image: kit101z/qodercli:latest
+    build:
+      context: qodercli
+      dockerfile: Dockerfile
+  qwen-code:
+    image: kit101z/qwen-code:latest
+    build:
+      context: qwen-code
+      dockerfile: Dockerfile
